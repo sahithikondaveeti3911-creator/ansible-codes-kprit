@@ -1,0 +1,9 @@
+- name: Sample playbook
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Install apache webserver
+      yum:
+        name: httpd
+        state: present
